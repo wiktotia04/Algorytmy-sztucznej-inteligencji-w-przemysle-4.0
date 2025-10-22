@@ -1,0 +1,1 @@
+# Algorytmy-sztucznej-inteligencji-w-przemysle-4.0
